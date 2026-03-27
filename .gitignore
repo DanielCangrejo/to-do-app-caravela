@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# SQLite database
+database/tasks.db
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+
+# Build output
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude memory
+.claude/
