@@ -126,3 +126,5 @@ Las tareas se guardan en el archivo SQLite 'database/tasks.db'. SQLite no necesi
 - Agregar filtros o una opción para ordenar las tareas por estado.
 - Migrar la base de datos a PostgreSQL u otra base de datos.
 - Escribir tests unitarios para los endpoints del backend.
+- Escalar la aplicación usando contenedores (Docker) con Kubernetes, permitiendo múltiples instancias para soportar mayor tráfico.
+- Mejorar rendimiento y seguridad mediante uso de caché en los endpoints.
